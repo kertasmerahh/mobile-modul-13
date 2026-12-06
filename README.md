@@ -1,12 +1,12 @@
-# Modul 14 - Firebase (Create & Read)
+# Modul 13 - Firebase (Create & Read)
 
-Aplikasi Flutter sederhana untuk **Tugas Pendahuluan Modul 14** yang mengintegrasikan **Firebase Cloud Firestore** dengan fitur **Create** (`createUsers()`) dan **Read Real-Time** (`StreamUsers()` + `StreamBuilder`).
+Aplikasi Flutter sederhana untuk **Tugas Pendahuluan Modul 13** yang mengintegrasikan **Firebase Cloud Firestore** dengan fitur **Create** (`createUsers()`) dan **Read Real-Time** (`StreamUsers()` + `StreamBuilder`).
 
 ## Fitur
 - **Read Real-Time (`StreamUsers`)**: Mengambil daftar data dari koleksi `users` di Cloud Firestore secara real-time menggunakan `StreamBuilder`.
 - **Create (`createUsers`)**: Menambahkan data user baru (`name`, `description`, `createdAt`) melalui modal bottom sheet dengan validasi input.
 
-> Catatan: Aplikasi ini dibatasi hanya pada fitur **Create** dan **Read** sesuai ketentuan Tugas Pendahuluan Modul 14.
+> Catatan: Aplikasi ini dibatasi hanya pada fitur **Create** dan **Read** sesuai ketentuan Tugas Pendahuluan Modul 13.
 
 ---
 
@@ -22,7 +22,7 @@ Aplikasi Flutter sederhana untuk **Tugas Pendahuluan Modul 14** yang mengintegra
    - Di halaman overview project Firebase, klik ikon **Android**.
    - Masukkan **Android package name**:
      ```
-     com.example.modul_14
+     com.example.modul_13
      ```
    - Unduh file **`google-services.json`**.
    - Letakkan file tersebut ke dalam folder:

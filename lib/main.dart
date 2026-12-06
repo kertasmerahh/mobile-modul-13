@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Modul 14 - Firebase',
+      title: 'Modul 13 - Firebase',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
@@ -187,7 +187,7 @@ class _HomePageState extends State<HomePage> {
     return Scaffold(
       backgroundColor: const Color(0xFFF5F6FA),
       appBar: AppBar(
-        title: const Text('Modul 14 - Firebase'),
+        title: const Text('Modul 13 - Firebase'),
         centerTitle: true,
         backgroundColor: Colors.white,
         surfaceTintColor: Colors.white,

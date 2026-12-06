@@ -1,8 +1,8 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:modul_14/controller.dart';
-import 'package:modul_14/main.dart';
+import 'package:modul_13/controller.dart';
+import 'package:modul_13/main.dart';
 
 class FakeController extends Controller {
   final List<UserModel> _items = [];
@@ -52,7 +52,7 @@ void main() {
     await tester.pumpAndSettle();
 
     // Verifikasi AppBar dan empty state
-    expect(find.text('Modul 14 - Firebase'), findsOneWidget);
+    expect(find.text('Modul 13 - Firebase'), findsOneWidget);
     expect(find.text('Belum ada data 😴'), findsOneWidget);
 
     // Buka modal bottom sheet tambah user

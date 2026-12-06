@@ -1,7 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="modul_14"
+        android:label="modul_13"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
